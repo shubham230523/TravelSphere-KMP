@@ -54,12 +54,6 @@ https://user-images.githubusercontent.com/33172684/218650285-2872c54e-e6cf-4888-
 
 ![image](https://user-images.githubusercontent.com/33172684/220402597-fc7f3c28-fc2d-45a8-87d1-cbc73a7cccec.png)
 
-
-## Web
-
-![Screenshot 2024-04-04 at 10 44 34 AM](https://github.com/shubham230523/TravelSphere-KMP/assets/33172684/3898e6fb-35a1-459e-b4e3-513811e19aab)
-
-
 ## How to contribute?
 To add a new country, follow this [guide](https://github.com/shubham230523/TravelSphere-KMP/wiki/How-to-add-a-new-Country)
 
